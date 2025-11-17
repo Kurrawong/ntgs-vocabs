@@ -15,8 +15,8 @@ tasks:
     desc: Build the oxigraph data
     cmds:
       - uv tool install prezmanifest
-      - uv run pm validate manifest.ttl
-      - uv run pm load file manifest.ttl data.trig
+      - uv run pm validate ../manifest.ttl
+      - uv run pm load file ../manifest.ttl data.trig
       - uv run oxigraph load --location pyoxigraph_data_dir --format application/trig --file data.trig
       - uv run oxigraph optimize --location pyoxigraph_data_dir
 

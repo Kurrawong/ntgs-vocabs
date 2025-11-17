@@ -14,7 +14,8 @@ tasks:
   vocabs:build:
     desc: Build the oxigraph data
     cmds:
-      - uv tool install prezmanifest rdflib
+      - uv tool install prezmanifest
+      - uv tool install rdflib
       - uv run pm validate ../manifest.ttl
       - uv run pm load file ../manifest.ttl data.trig
       # TODO: remove conversion to n-triples once this issue is addressed in Prez: https://github.com/RDFLib/prez/issues/445

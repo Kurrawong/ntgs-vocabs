@@ -1,0 +1,73 @@
+# This workflow publishes an NTGS Prez function app with the vocab data baked in.
+# It is triggered when a GitHub push to the main branch is made.
+
+name: Deploy Prez to Development
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  id-token: write
+  packages: write
+  contents: read
+
+env:
+  AZURE_RESOURCE_GROUP: ${{ vars.AZURE_RESOURCE_GROUP }}
+  AZURE_FUNCTION_APP_NAME: ${{ vars.AZURE_FUNCTION_APP_NAME }}
+  AZURE_FUNCTION_APP_PROJECT_PATH: prez
+
+jobs:
+  deploy-prez:
+    environment: development
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: prez
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: "Set up Python"
+        uses: actions/setup-python@v6
+        with:
+          python-version-file: "prez/pyproject.toml"
+
+      - name: Install Task
+        uses: arduino/setup-task@v2
+        with:
+          version: 3.x
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.8.17"
+          enable-cache: true
+
+      - name: Install the project
+        run: task uv:sync
+
+      - name: Generate requirements.txt
+        run: task uv:export
+
+      - name: Create and install azure function app python packages
+        run: uv pip install --target "./.python_packages/lib/site-packages" -r ./requirements.txt
+
+      - name: Build the oxigraph data
+        run: task vocabs:build
+
+      - name: Azure login
+        uses: azure/login@v2
+        if: ${{ !env.ACT }}
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Upload function app package
+        uses: Azure/functions-action@v1
+        if: ${{ !env.ACT }}
+        with:
+          app-name: ${{ env.AZURE_FUNCTION_APP_NAME }}
+          package: "${{ env.AZURE_FUNCTION_APP_PROJECT_PATH }}"

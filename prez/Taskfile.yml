@@ -19,9 +19,9 @@ tasks:
       - uv run pm validate ../manifest.ttl
       - uv run pm load file ../manifest.ttl data.trig
       # TODO: remove conversion to n-triples once this issue is addressed in Prez: https://github.com/RDFLib/prez/issues/445
-      # - uv run rdfpipe -i application/trig -o ntriples data.trig > data.nt
-      # - uv run oxigraph load --location pyoxigraph_data_dir --format application/n-triples --file data.nt
-      - uv run oxigraph load --location pyoxigraph_data_dir --format application/trig --file data.trig
+      - uv run rdfpipe -i application/trig -o ntriples data.trig > data.nt
+      - uv run oxigraph load --location pyoxigraph_data_dir --format application/n-triples --file data.nt
+      # - uv run oxigraph load --location pyoxigraph_data_dir --format application/trig --file data.trig
       - uv run oxigraph optimize --location pyoxigraph_data_dir
 
   dev:

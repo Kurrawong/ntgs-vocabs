@@ -20,7 +20,7 @@ files = [
     "LithologyQualifier.xlsx",
     "LocationRelativeOre.xlsx",
     "MiningMethod.xlsx",
-    #"ModelGenesis.xlsx",
+    "ModelGenesis.xlsx",
     "OreBodyShape.xlsx",
     "OreControl.xlsx",
     "OreTexture.xlsx",

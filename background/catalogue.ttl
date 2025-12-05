@@ -10,6 +10,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <https://linked.data.gov.au/def/compass-directions> ,
         <https://linked.data.gov.au/def/cox-classification> ,
         <https://linked.data.gov.au/def/earthsci-for> ,
+        <http://linked.data.gov.au/def/earth-science-data-category> ,
         <https://linked.data.gov.au/def/exploration-method> ,
         <https://linked.data.gov.au/def/facies> ,
         <https://linked.data.gov.au/def/grain-size> ,
@@ -19,6 +20,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <https://linked.data.gov.au/def/location-relative-ore> ,
         <https://linked.data.gov.au/def/mineral-occurrence-size> ,
         <https://linked.data.gov.au/def/mining-method> ,
+        <https://linked.data.gov.au/def/model-genesis> ,
         <https://linked.data.gov.au/def/ore-body-shape> ,
         <https://linked.data.gov.au/def/overall-style> ,
         <https://linked.data.gov.au/def/rock-unit-structure> ,
@@ -27,7 +29,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     schema:codeRepository "https://github.com/kurrawong/ntgs-vocabs" ;
     schema:contributor <https://kurrawong.ai> ;
     schema:creator <https://linked.data.gov.au/org/ntgs> ;
-    schema:dateCreated "2025-11-15"^^xsd:gYear ;
+    schema:dateCreated "2025-11-15"^^xsd:date ;
     schema:dateModified "2025-12-05"^^xsd:date ;
     schema:description "NTGS's vocabularies of controlled terms from the Northern Territory Geological Survey" ;
     schema:name "NTGS Vocabularies" ;

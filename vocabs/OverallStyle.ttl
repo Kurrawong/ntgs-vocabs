@@ -1,0 +1,103 @@
+PREFIX : <https://linked.data.gov.au/def/overall-style/>
+PREFIX cs: <https://linked.data.gov.au/def/overall-style>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:bedded
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "bedded"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "bedded"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:breccia-fill
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "breccia fill"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "breccia fill"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:disseminated
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "disseminated"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "disseminated"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:massive
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "massive"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "massive"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:multi-vein
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "multi-vein"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "multi-vein"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sheeted-vein
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "sheeted vein"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "sheeted vein"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:stockwork
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "stockwork"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "stockwork"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:vein
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "vein"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "vein"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Overall Style"@en ;
+    skos:hasTopConcept
+        :bedded ,
+        :breccia-fill ,
+        :disseminated ,
+        :massive ,
+        :multi-vein ,
+        :sheeted-vein ,
+        :stockwork ,
+        :vein ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Overall Style"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

@@ -10,6 +10,25 @@ vocabs_folder = Path(__file__).parent.parent / "vocabs"
 files = [
     "AgeRelativeMineral.xlsx",
     "CoxClassification.xlsx",
+    "Direction.xlsx",
+    "ExplorationMethod.xlsx",
+    "Facies.xlsx",
+    "GrainSize.xlsx",
+    "HostRockRelationship.xlsx",
+    "Lamination.xlsx",
+    "Lithology.xlsx",
+    "LithologyQualifier.xlsx",
+    "LocationRelativeOre.xlsx",
+    "MiningMethod.xlsx",
+    #"ModelGenesis.xlsx",
+    "OreBodyShape.xlsx",
+    "OreControl.xlsx",
+    "OreTexture.xlsx",
+    "OverallStyle.xlsx",
+    "Size.xlsx",
+    "Structure.xlsx",
+    "WallrockAlteration.xlsx",
+    "WeatheringEffect.xlsx",
 ]
 
 cs_iris = []

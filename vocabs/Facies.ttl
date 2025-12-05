@@ -1,0 +1,123 @@
+PREFIX : <https://linked.data.gov.au/def/facies/>
+PREFIX cs: <https://linked.data.gov.au/def/facies>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:albite-epidote-hornfels
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Albite Epidote Hornfels"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Albite Epidote Hornfels"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:amphibolite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Amphibolite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Amphibolite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:granulite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Granulite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Granulite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:greenschist
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Greenschist"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Greenschist"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:hornblend-hornfels
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Hornblend Hornfels"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Hornblend Hornfels"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:hornfels
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Hornfels"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Hornfels"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:lower-amphibolite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Lower Amphibolite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Lower Amphibolite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:lower-greenschist
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Lower Greenschist"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Lower Greenschist"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:upper-amphibolite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Upper Amphibolite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Upper Amphibolite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:upper-greenschist
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Upper Greenschist"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Upper Greenschist"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Facies"@en ;
+    skos:hasTopConcept
+        :albite-epidote-hornfels ,
+        :amphibolite ,
+        :granulite ,
+        :greenschist ,
+        :hornblend-hornfels ,
+        :hornfels ,
+        :lower-amphibolite ,
+        :lower-greenschist ,
+        :upper-amphibolite ,
+        :upper-greenschist ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Facies"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

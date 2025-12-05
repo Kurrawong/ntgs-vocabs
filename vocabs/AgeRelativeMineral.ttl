@@ -64,8 +64,8 @@ cs:
     skos:historyNote "Created from DB reference table" ;
     skos:prefLabel "Age Relative Mineral"@en ;
     schema:creator <https://linked.data.gov.au/org/ntgs> ;
-    schema:dateCreated "2025-12-03"^^xsd:date ;
-    schema:dateModified "2025-12-03"^^xsd:date ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
     schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
     schema:publisher <https://linked.data.gov.au/org/ntgs> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;

@@ -1,0 +1,103 @@
+PREFIX : <https://linked.data.gov.au/def/exploration-method/>
+PREFIX cs: <https://linked.data.gov.au/def/exploration-method>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:costeaning
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Costeaning"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Costeaning"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:drilling
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Drilling"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Drilling"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:general-prospecting
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "General prospecting"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "General prospecting"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:geochemistry
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Geochemistry"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Geochemistry"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:geological-mapping
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Geological mapping"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Geological mapping"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:geophysics
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Geophysics"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Geophysics"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:shaft
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Shaft"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Shaft"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:shallow-pit
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Shallow pit"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Shallow pit"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Exploration Method"@en ;
+    skos:hasTopConcept
+        :costeaning ,
+        :drilling ,
+        :general-prospecting ,
+        :geochemistry ,
+        :geological-mapping ,
+        :geophysics ,
+        :shaft ,
+        :shallow-pit ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Exploration Method"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

@@ -1,0 +1,103 @@
+PREFIX : <https://linked.data.gov.au/def/grain-size/>
+PREFIX cs: <https://linked.data.gov.au/def/grain-size>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:coarse
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Coarse grain size"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Coarse"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fine
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Fine grain size"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Fine"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fine-to-coarse
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Range from fine to coarse"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Fine to coarse"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fine-to-medium
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Range from fine to medium"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Fine to medium"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:medium
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Medium grain size"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Medium"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:medium-to-coarse
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Range from medium to coarse"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Medium to coarse"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:microscopic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Too small to be seen unaided"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Microscopic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:very-coarse
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Very coarse grain size"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Very coarse"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Grain Size"@en ;
+    skos:hasTopConcept
+        :coarse ,
+        :fine ,
+        :fine-to-coarse ,
+        :fine-to-medium ,
+        :medium ,
+        :medium-to-coarse ,
+        :microscopic ,
+        :very-coarse ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Grain Size"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

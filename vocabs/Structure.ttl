@@ -1,0 +1,223 @@
+PREFIX : <https://linked.data.gov.au/def/rock-unit-structure/>
+PREFIX cs: <https://linked.data.gov.au/def/rock-unit-structure>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:anticline
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Anticline"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Anticline"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:bedding
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Bedding"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Bedding"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:breccia-pipe
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Breccia pipe"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Breccia pipe"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cleavage
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Cleavage"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Cleavage"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:contact
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Contact"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Contact"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:drag-fold
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Drag fold"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Drag fold"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:dyke
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Dyke"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Dyke"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fault
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Fault"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Fault"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fissure
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Fissure"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Fissure"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fold
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Fold"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Fold"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fracture
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Fracture"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Fracture"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:joint
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Joint"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Joint"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:monocline
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Monocline"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Monocline"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:parasitic-fold
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Parasitic fold"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Parasitic fold"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:reverse-fault
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Reverse fault"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Reverse fault"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:shear
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Shear"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Shear"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sill
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sill"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Sill"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:syncline
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Syncline"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Syncline"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:unconformity
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Unconformity"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Unconformity"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:vein
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Vein"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Vein"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Rock Unit Structure"@en ;
+    skos:hasTopConcept
+        :anticline ,
+        :bedding ,
+        :breccia-pipe ,
+        :cleavage ,
+        :contact ,
+        :drag-fold ,
+        :dyke ,
+        :fault ,
+        :fissure ,
+        :fold ,
+        :fracture ,
+        :joint ,
+        :monocline ,
+        :parasitic-fold ,
+        :reverse-fault ,
+        :shear ,
+        :sill ,
+        :syncline ,
+        :unconformity ,
+        :vein ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Rock Unit Structure"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

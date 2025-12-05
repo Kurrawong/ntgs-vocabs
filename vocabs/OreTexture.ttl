@@ -1,0 +1,553 @@
+PREFIX : <https://linked.data.gov.au/def/ore-body-shape/>
+PREFIX cs: <https://linked.data.gov.au/def/ore-body-shape>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:amygdale-fill
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Amygdale fill"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Amygdale fill"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:banded
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Banded"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Banded"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:blebs
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Blebs"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Blebs"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:botryoidal
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Botryoidal"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Botryoidal"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:boxwork
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Boxwork"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Boxwork"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:breccia
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Breccia"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Breccia"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cellular
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Cellular"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Cellular"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:chert-rich-horizons
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Chert-rich horizons"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Chert-rich horizons"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:coating
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Coating"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Coating"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:colloform
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Colloform"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Colloform"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cumulate
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Cumulate"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Cumulate"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:dendritic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Dendritic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Dendritic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:disseminated
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Disseminated"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Disseminated"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:earthy
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Earthy"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Earthy"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fibrous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Fibrous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Fibrous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:films-on-joint-surfaces
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Films on joint surfaces"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Films on joint surfaces"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:flaky
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Flaky"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Flaky"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fracture-filling
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Fracture filling"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Fracture filling"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fragments
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Fragments"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Fragments"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:granular
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Granular"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Granular"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:impregnation
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Impregnation"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Impregnation"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:intergranular
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Intergranular"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Intergranular"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:interstitial
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Interstitial"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Interstitial"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:irregular
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Irregular"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Irregular"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:irregular-patches
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Irregular patches"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Irregular patches"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:irregular-veinlets
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Irregular veinlets"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Irregular veinlets"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:joint-coatings
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Joint coatings"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Joint coatings"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:joint-filling
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Joint filling"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Joint filling"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:karst
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Karst"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Karst"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:laminated
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Laminated"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Laminated"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:layered
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Layered"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Layered"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:massive
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Massive"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Massive"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:microveinlets
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Microveinlets"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Microveinlets"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:nodular
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Nodular"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Nodular"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:oolitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Oolitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Oolitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:open-space-filling
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Open space filling"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Open space filling"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pisolitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Pisolitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Pisolitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pods
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Pods"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Pods"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:porous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Porous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Porous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:radiating
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Radiating"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Radiating"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:replacement
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Replacement"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Replacement"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:rich-pockets
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Rich pockets"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Rich pockets"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:seam
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Seam"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Seam"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:smears
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Smears"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Smears"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:staining
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Staining"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Staining"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:stockwork
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Stockwork"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Stockwork"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:stringer
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Stringer"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Stringer"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:thin-films-along-fractures
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Thin films along fractures"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Thin films along fractures"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:tubular
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Tubular"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Tubular"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:veinlet
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Veinlet"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Veinlet"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:vesicular
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Vesicular"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Vesicular"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:voids
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Voids"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Voids"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:vugs
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Vugs"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Vugs"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Ore Texture"@en ;
+    skos:hasTopConcept
+        :amygdale-fill ,
+        :banded ,
+        :blebs ,
+        :botryoidal ,
+        :boxwork ,
+        :breccia ,
+        :cellular ,
+        :chert-rich-horizons ,
+        :coating ,
+        :colloform ,
+        :cumulate ,
+        :dendritic ,
+        :disseminated ,
+        :earthy ,
+        :fibrous ,
+        :films-on-joint-surfaces ,
+        :flaky ,
+        :fracture-filling ,
+        :fragments ,
+        :granular ,
+        :impregnation ,
+        :intergranular ,
+        :interstitial ,
+        :irregular ,
+        :irregular-patches ,
+        :irregular-veinlets ,
+        :joint-coatings ,
+        :joint-filling ,
+        :karst ,
+        :laminated ,
+        :layered ,
+        :massive ,
+        :microveinlets ,
+        :nodular ,
+        :oolitic ,
+        :open-space-filling ,
+        :pisolitic ,
+        :pods ,
+        :porous ,
+        :radiating ,
+        :replacement ,
+        :rich-pockets ,
+        :seam ,
+        :smears ,
+        :staining ,
+        :stockwork ,
+        :stringer ,
+        :thin-films-along-fractures ,
+        :tubular ,
+        :veinlet ,
+        :vesicular ,
+        :voids ,
+        :vugs ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Ore Texture"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

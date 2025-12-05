@@ -1,0 +1,143 @@
+PREFIX : <https://linked.data.gov.au/def/grain-size/>
+PREFIX cs: <https://linked.data.gov.au/def/grain-size>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:concordant
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "concordant"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "concordant"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:discordant
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "discordant"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "discordant"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fault-contact
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "fault contact"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "fault contact"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:intrusive-contact
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "intrusive contact"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "intrusive contact"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:irregular
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "irregular"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "irregular"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pipe
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pipe"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pipe"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:placer
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "placer"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "placer"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sedimentary-contact
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "sedimentary contact"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "sedimentary contact"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:stratabound
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "stratabound"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "stratabound"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:stratiform
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "stratiform"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "stratiform"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:unconformity
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "unconformity"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "unconformity"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:vein
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "vein"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "vein"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Grain Size"@en ;
+    skos:hasTopConcept
+        :concordant ,
+        :discordant ,
+        :fault-contact ,
+        :intrusive-contact ,
+        :irregular ,
+        :pipe ,
+        :placer ,
+        :sedimentary-contact ,
+        :stratabound ,
+        :stratiform ,
+        :unconformity ,
+        :vein ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Grain Size"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

@@ -1,0 +1,103 @@
+PREFIX : <https://linked.data.gov.au/def/compass-directions/>
+PREFIX cs: <https://linked.data.gov.au/def/compass-directions>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:e
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Compass East"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "East"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:n
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Compass North"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "North"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:ne
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Compass North East"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "North East"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:nw
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Compass North West"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "North West"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:s
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Compass South"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "South"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:se
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Compass South East"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "South East"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sw
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Compass South West"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "South West"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:w
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Compass West"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "West"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Cardinal directions on the compass"@en ;
+    skos:hasTopConcept
+        :e ,
+        :n ,
+        :ne ,
+        :nw ,
+        :s ,
+        :se ,
+        :sw ,
+        :w ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Compass directions"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/anzsrc-for/2020/460106> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

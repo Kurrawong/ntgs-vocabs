@@ -1,0 +1,173 @@
+PREFIX : <https://linked.data.gov.au/def/wallrock-alteration/>
+PREFIX cs: <https://linked.data.gov.au/def/wallrock-alteration>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:advanced-argillic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "advanced argillic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "advanced argillic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:albitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "albitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "albitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:argillic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "argillic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "argillic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:carbonitisation
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "carbonitisation"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "carbonitisation"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:chloritic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "chloritic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "chloritic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:greisen
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "greisen"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "greisen"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:hematitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "hematitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "hematitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:potassic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "potassic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "potassic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:propylitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "propylitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "propylitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sericitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "sericitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "sericitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:serpentinisation
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "serpentinisation"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "serpentinisation"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:silicic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "silicic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "silicic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:skarn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "skarn"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "skarn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:tourmalinisation
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "tourmalinisation"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "tourmalinisation"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:zeolitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "zeolitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "zeolitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Wallrock Alteration"@en ;
+    skos:hasTopConcept
+        :advanced-argillic ,
+        :albitic ,
+        :argillic ,
+        :carbonitisation ,
+        :chloritic ,
+        :greisen ,
+        :hematitic ,
+        :potassic ,
+        :propylitic ,
+        :sericitic ,
+        :serpentinisation ,
+        :silicic ,
+        :skarn ,
+        :tourmalinisation ,
+        :zeolitic ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Wallrock Alteration"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

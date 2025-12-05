@@ -1,0 +1,63 @@
+PREFIX : <https://linked.data.gov.au/def/lamination/>
+PREFIX cs: <https://linked.data.gov.au/def/lamination>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:contact
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Contact"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Contact"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:regional
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Regional"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Regional"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:regional-contact
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Regional/Contact"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Regional/Contact"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:retrograde
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Retrograde"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Retrograde"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Lamination"@en ;
+    skos:hasTopConcept
+        :contact ,
+        :regional ,
+        :regional-contact ,
+        :retrograde ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Lamination"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

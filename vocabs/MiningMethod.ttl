@@ -1,0 +1,73 @@
+PREFIX : <https://linked.data.gov.au/def/mining-method/>
+PREFIX cs: <https://linked.data.gov.au/def/mining-method>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:open-cut
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Open Cut"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Open Cut"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:open-cut-underground
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Open Cut/Underground"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Open Cut/Underground"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:surface
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Surface"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Surface"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:surface-underground
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Surface/Underground"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Surface/Underground"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:underground
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Underground"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Underground"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Mining Method"@en ;
+    skos:hasTopConcept
+        :open-cut ,
+        :open-cut-underground ,
+        :surface ,
+        :surface-underground ,
+        :underground ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Mining Method"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

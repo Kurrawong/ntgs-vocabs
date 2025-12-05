@@ -5,16 +5,31 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://linked.data.gov.au/dataset/ntgs-vocabs>
     a dcat:Catalog ;
+    dcterms:hasPart
+        <https://linked.data.gov.au/def/age-relative-mineral> ,
+        <https://linked.data.gov.au/def/compass-directions> ,
+        <https://linked.data.gov.au/def/cox-classification> ,
+        <https://linked.data.gov.au/def/earthsci-for> ,
+        <https://linked.data.gov.au/def/exploration-method> ,
+        <https://linked.data.gov.au/def/facies> ,
+        <https://linked.data.gov.au/def/grain-size> ,
+        <https://linked.data.gov.au/def/lamination> ,
+        <https://linked.data.gov.au/def/lithology> ,
+        <https://linked.data.gov.au/def/lithology-qualifier> ,
+        <https://linked.data.gov.au/def/location-relative-ore> ,
+        <https://linked.data.gov.au/def/mineral-occurrence-size> ,
+        <https://linked.data.gov.au/def/mining-method> ,
+        <https://linked.data.gov.au/def/ore-body-shape> ,
+        <https://linked.data.gov.au/def/overall-style> ,
+        <https://linked.data.gov.au/def/rock-unit-structure> ,
+        <https://linked.data.gov.au/def/wallrock-alteration> ,
+        <https://linked.data.gov.au/def/weathering-effect> ;
     schema:codeRepository "https://github.com/kurrawong/ntgs-vocabs" ;
     schema:contributor <https://kurrawong.ai> ;
     schema:creator <https://linked.data.gov.au/org/ntgs> ;
     schema:dateCreated "2025-11-15"^^xsd:gYear ;
     schema:dateModified "2025-12-05"^^xsd:date ;
     schema:description "NTGS's vocabularies of controlled terms from the Northern Territory Geological Survey" ;
-    dcterms:hasPart
-        <https://linked.data.gov.au/def/age-relative-mineral> ,
-        <https://linked.data.gov.au/def/cox-classification> ,
-        <https://linked.data.gov.au/def/earthsci-for> ;
     schema:name "NTGS Vocabularies" ;
     schema:publisher <https://linked.data.gov.au/org/ntgs> ;
 .

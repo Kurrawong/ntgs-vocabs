@@ -1,0 +1,2843 @@
+PREFIX : <https://linked.data.gov.au/def/lithology-qualifier/>
+PREFIX cs: <https://linked.data.gov.au/def/lithology-qualifier>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:actinolite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "actinolite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "actinolite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:aeolian
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "aeolian"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "aeolian"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:albite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "albite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "albite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:algal
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "algal"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "algal"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:alkali
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "alkali"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "alkali"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:allanite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "allanite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "allanite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:almandine
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "almandine"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "almandine"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:altered
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "altered"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "altered"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:aluminosilicate-unspecified
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "aluminosilicate (unspecified)"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "aluminosilicate (unspecified)"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:aluminous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "aluminous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "aluminous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:amphibole
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "amphibole"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "amphibole"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:amygdaloidal
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "amygdaloidal"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "amygdaloidal"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:analcime
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "analcime"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "analcime"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:andalusite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "andalusite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "andalusite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:andesine
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "andesine"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "andesine"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:anorthite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "anorthite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "anorthite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:anorthoclase
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "anorthoclase"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "anorthoclase"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:anthophyllite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "anthophyllite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "anthophyllite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:apatite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "apatite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "apatite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:aphanitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "aphanitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "aphanitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:arenaceous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "arenaceous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "arenaceous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:argillic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "argillic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "argillic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:arkosic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "arkosic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "arkosic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:augite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "augite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "augite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:banded
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "banded"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "banded"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:barite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "barite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "barite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:basaltic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "basaltic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "basaltic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:basic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "basic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "basic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:beryl
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "beryl"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "beryl"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:biotite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "biotite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "biotite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:bitumenous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "bitumenous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "bitumenous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:bleached
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "bleached"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "bleached"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:blocky
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "blocky"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "blocky"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:bornite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "bornite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "bornite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:botryoidal
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "botryoidal"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "botryoidal"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:bouldery
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "bouldery"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "bouldery"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:brecciated
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "brecciated"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "brecciated"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:bytownite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "bytownite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "bytownite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:calc-silicate
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "calc-silicate"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "calc-silicate"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:calcareous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "calcareous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "calcareous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:calcic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "calcic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "calcic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:calcite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "calcite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "calcite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:carbonaceous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "carbonaceous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "carbonaceous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:carbonate
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "carbonate"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "carbonate"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cassiterite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "cassiterite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "cassiterite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:chalcopyrite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "chalcopyrite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "chalcopyrite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:chemical
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "chemical"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "chemical"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cherty
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "cherty"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "cherty"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:chiastolite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "chiastolite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "chiastolite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:chlorite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "chlorite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "chlorite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:chloritic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "chloritic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "chloritic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:chloritoid
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "chloritoid"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "chloritoid"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:chromite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "chromite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "chromite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cinnabar
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "cinnabar"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "cinnabar"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:clast-supported
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "clast supported"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "clast supported"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:clastic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "clastic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "clastic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:clay-mineral
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "clay mineral"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "clay mineral"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:clinoamphibole
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "clinoamphibole"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "clinoamphibole"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:clinopyroxene
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "clinopyroxene"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "clinopyroxene"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:clinozoisite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "clinozoisite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "clinozoisite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:coarse
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "coarse"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "coarse"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:conglomeratic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "conglomeratic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "conglomeratic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cordierite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "cordierite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "cordierite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:corundum
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "corundum"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "corundum"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:covellite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "covellite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "covellite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cristobalite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "cristobalite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "cristobalite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cummingtonite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "cummingtonite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "cummingtonite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cumulate
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "cumulate"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "cumulate"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cuprite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "cuprite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "cuprite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cyclic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "cyclic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "cyclic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:dark
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "dark"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "dark"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:diapiric
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "diapiric"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "diapiric"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:diopside
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "diopside"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "diopside"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:dolomite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "dolomite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "dolomite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:dolomitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "dolomitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "dolomitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:enstatite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "enstatite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "enstatite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:epiclastic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "epiclastic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "epiclastic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:epidote
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "epidote"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "epidote"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:equigranular
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "equigranular"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "equigranular"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:eutaxitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "eutaxitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "eutaxitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:extrusive
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "extrusive"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "extrusive"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fayalite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "fayalite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "fayalite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:feldspar
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "feldspar"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "feldspar"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:feldspathic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "feldspathic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "feldspathic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:feldspathoid
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "feldspathoid"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "feldspathoid"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:feldspathoidal
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "feldspathoidal"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "feldspathoidal"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:felsic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "felsic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "felsic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:ferruginous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "ferruginous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "ferruginous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fiamme
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "fiamme"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "fiamme"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fine
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "fine"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "fine"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fine-grained
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "fine grained"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "fine grained"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:flaggy
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "flaggy"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "flaggy"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fluorite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "fluorite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "fluorite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:foid
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "foid"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "foid"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:foliated
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "foliated"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "foliated"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fractured
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "fractured"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "fractured"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:friable
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "friable"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "friable"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:galena
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "galena"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "galena"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:garnet
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "garnet"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "garnet"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:glassy
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "glassy"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "glassy"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:glauconite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "glauconite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "glauconite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:glaucophane
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "glaucophane"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "glaucophane"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:goethite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "goethite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "goethite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:gossanous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "gossanous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "gossanous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:granitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "granitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "granitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:graphite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "graphite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "graphite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:graphitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "graphitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "graphitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:gritty
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "gritty"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "gritty"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:grossular
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "grossular"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "grossular"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:gypsum
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "gypsum"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "gypsum"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:halite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "halite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "halite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:hematite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "hematite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "hematite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:hematitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "hematitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "hematitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:heterolithic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "heterolithic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "heterolithic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:high-grade
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "high-grade"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "high-grade"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:high-k
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "high-K"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "high-K"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:high-mg
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "high-Mg"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "high-Mg"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:highly-magnetic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "highly magnetic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "highly magnetic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:hornblende
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "hornblende"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "hornblende"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:illite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "illite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "illite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:ilmenite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "ilmenite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "ilmenite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:intermediate
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "intermediate"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "intermediate"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:intrusive
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "intrusive"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "intrusive"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:jadeite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "jadeite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "jadeite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:jaspilitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "jaspilitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "jaspilitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:k-feldspar
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "k-feldspar"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "k-feldspar"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:kaolinised
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "kaolinised"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "kaolinised"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:kaolinite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "kaolinite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "kaolinite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:kyanite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "kyanite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "kyanite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:labradorite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "labradorite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "labradorite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:laminated
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "laminated"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "laminated"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:lapilli
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "lapilli"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "lapilli"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:lateritic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "lateritic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "lateritic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:laumontite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "laumontite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "laumontite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:lawsonite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "lawsonite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "lawsonite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:layered
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "layered"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "layered"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:leached
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "leached"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "leached"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:leucite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "leucite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "leucite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:leucocratic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "leucocratic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "leucocratic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:light
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "light"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "light"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:limonitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "limonitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "limonitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:lineated
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "lineated"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "lineated"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:lithic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "lithic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "lithic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:low-grade
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "low-grade"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "low-grade"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:low-k
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "low-K"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "low-K"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:mafic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "mafic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "mafic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:magnesian
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "magnesian"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "magnesian"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:magnesite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "magnesite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "magnesite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:magnetite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "magnetite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "magnetite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:malachite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "malachite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "malachite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:marcasite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "marcasite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "marcasite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:massive
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "massive"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "massive"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:matrix-supported
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "matrix supported"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "matrix supported"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:medium-k
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "medium-K"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "medium-K"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:megacrystic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "megacrystic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "megacrystic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:melanocratic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "melanocratic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "melanocratic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:mesocumulate
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "mesocumulate"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "mesocumulate"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:meta
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "meta"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "meta"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:metamorphosed
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "metamorphosed"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "metamorphosed"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:mica
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "mica"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "mica"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:micaceous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "micaceous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "micaceous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:micro
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "micro"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "micro"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:microcline
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "microcline"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "microcline"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:microcrystalline
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "microcrystalline"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "microcrystalline"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:migmatitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "migmatitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "migmatitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:milky
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "milky"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "milky"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:molybdenite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "molybdenite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "molybdenite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:monazite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "monazite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "monazite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:monomictic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "monomictic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "monomictic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:montmorillonite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "montmorillonite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "montmorillonite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:muddy
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "muddy"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "muddy"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:muscovite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "muscovite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "muscovite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:mylonitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "mylonitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "mylonitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:nepheline
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "nepheline"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "nepheline"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:nodular
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "nodular"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "nodular"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:oligoclase
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "oligoclase"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "oligoclase"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:olivine
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "olivine"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "olivine"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:oolitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "oolitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "oolitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:opal
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "opal"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "opal"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:opaque-mineral
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "opaque mineral"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "opaque mineral"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:organic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "organic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "organic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:ortho
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "ortho"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "ortho"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:orthoamphibole
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "orthoamphibole"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "orthoamphibole"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:orthoclase
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "orthoclase"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "orthoclase"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:orthocumulate
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "orthocumulate"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "orthocumulate"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:orthopyroxene
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "orthopyroxene"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "orthopyroxene"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:oxidised
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "oxidised"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "oxidised"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pale
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pale"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pale"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:para
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "para"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "para"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pebbly
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pebbly"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pebbly"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pelitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pelitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pelitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:peralkaline
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "peralkaline"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "peralkaline"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:phlogopite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "phlogopite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "phlogopite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:phosphate
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "phosphate"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "phosphate"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:phosphatic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "phosphatic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "phosphatic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:picro
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "picro"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "picro"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pigeonite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pigeonite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pigeonite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pisolitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pisolitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pisolitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:plagioclase
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "plagioclase"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "plagioclase"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:poddy
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "poddy"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "poddy"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:poikilitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "poikilitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "poikilitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:polymict
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "polymict"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "polymict"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:poor
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "poor"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "poor"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:poorly-sorted
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "poorly sorted"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "poorly sorted"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:porous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "porous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "porous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:porphyritic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "porphyritic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "porphyritic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:potassic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "potassic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "potassic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:prehnite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "prehnite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "prehnite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:psammitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "psammitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "psammitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pseudobrecciated
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pseudobrecciated"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pseudobrecciated"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pumpellyite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pumpellyite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pumpellyite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pyrite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pyrite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pyrite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pyritic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pyritic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pyritic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pyroclastic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pyroclastic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pyroclastic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pyrope
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pyrope"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pyrope"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pyrophyllite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pyrophyllite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pyrophyllite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pyroxene
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pyroxene"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pyroxene"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:pyrrhotite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "pyrrhotite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "pyrrhotite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:quartz
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "quartz"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "quartz"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:quartzo-feldspathic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "quartzo-feldspathic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "quartzo-feldspathic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:radiolarian
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "radiolarian"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "radiolarian"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:recrystallised
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "recrystallised"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "recrystallised"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:residual
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "residual"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "residual"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:resinous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "resinous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "resinous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:retrograde
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "retrograde"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "retrograde"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:reworked
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "reworked"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "reworked"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:rhodonite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "rhodonite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "rhodonite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:rhythmic-layered
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "rhythmic-layered"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "rhythmic-layered"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:rich
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "rich"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "rich"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:rutile
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "rutile"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "rutile"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sandy
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "sandy"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "sandy"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sanidine
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "sanidine"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "sanidine"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:scapolite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "scapolite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "scapolite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:scheelite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "scheelite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "scheelite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:schistose
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "schistose"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "schistose"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:schorl
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "schorl"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "schorl"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sericite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "sericite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "sericite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sericitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "sericitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "sericitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:serpentine
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "serpentine"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "serpentine"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sheared
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "sheared"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "sheared"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:siderite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "siderite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "siderite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:siliceous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "siliceous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "siliceous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:silicified
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "silicified"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "silicified"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sillimanite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "sillimanite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "sillimanite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:silty
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "silty"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "silty"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sodic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "sodic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "sodic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:specular
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "specular"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "specular"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:spessartine
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "spessartine"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "spessartine"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sphalerite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "sphalerite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "sphalerite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:spinel
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "spinel"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "spinel"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:staurolite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "staurolite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "staurolite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:stibnite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "stibnite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "stibnite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:stilpnomelane
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "stilpnomelane"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "stilpnomelane"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:stromatilitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "stromatilitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "stromatilitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sulphide
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "sulphide"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "sulphide"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sulphidic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "sulphidic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "sulphidic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:talc
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "talc"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "talc"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:tephri
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "tephri"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "tephri"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:tholeiitic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "tholeiitic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "tholeiitic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:titanite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "titanite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "titanite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:topaz
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "topaz"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "topaz"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:tourmaline
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "tourmaline"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "tourmaline"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:trachy
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "trachy"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "trachy"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:tremolite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "tremolite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "tremolite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:tridymite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "tridymite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "tridymite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:tuffaceous
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "tuffaceous"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "tuffaceous"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:ultrabasic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "ultrabasic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "ultrabasic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:ultramafic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "ultramafic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "ultramafic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:ulvospinel
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "ulvospinel"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "ulvospinel"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:undifferentiated
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "undifferentiated"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "undifferentiated"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:uranium
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "uranium"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "uranium"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:veined
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "veined"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "veined"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:vermiculite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "vermiculite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "vermiculite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:vesicular
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "vesicular"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "vesicular"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:vesuvianite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "vesuvianite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "vesuvianite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:vitric
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "vitric"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "vitric"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:volcanic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "volcanic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "volcanic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:volcaniclastic
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "volcaniclastic"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "volcaniclastic"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:weathered
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "weathered"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "weathered"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:welded
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "welded"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "welded"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:zeolite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "zeolite"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "zeolite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:zircon
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "zircon"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "zircon"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Lithology Qualifier"@en ;
+    skos:hasTopConcept
+        :actinolite ,
+        :aeolian ,
+        :albite ,
+        :algal ,
+        :alkali ,
+        :allanite ,
+        :almandine ,
+        :altered ,
+        :aluminosilicate-unspecified ,
+        :aluminous ,
+        :amphibole ,
+        :amygdaloidal ,
+        :analcime ,
+        :andalusite ,
+        :andesine ,
+        :anorthite ,
+        :anorthoclase ,
+        :anthophyllite ,
+        :apatite ,
+        :aphanitic ,
+        :arenaceous ,
+        :argillic ,
+        :arkosic ,
+        :augite ,
+        :banded ,
+        :barite ,
+        :basaltic ,
+        :basic ,
+        :beryl ,
+        :biotite ,
+        :bitumenous ,
+        :bleached ,
+        :blocky ,
+        :bornite ,
+        :botryoidal ,
+        :bouldery ,
+        :brecciated ,
+        :bytownite ,
+        :calc-silicate ,
+        :calcareous ,
+        :calcic ,
+        :calcite ,
+        :carbonaceous ,
+        :carbonate ,
+        :cassiterite ,
+        :chalcopyrite ,
+        :chemical ,
+        :cherty ,
+        :chiastolite ,
+        :chlorite ,
+        :chloritic ,
+        :chloritoid ,
+        :chromite ,
+        :cinnabar ,
+        :clast-supported ,
+        :clastic ,
+        :clay-mineral ,
+        :clinoamphibole ,
+        :clinopyroxene ,
+        :clinozoisite ,
+        :coarse ,
+        :conglomeratic ,
+        :cordierite ,
+        :corundum ,
+        :covellite ,
+        :cristobalite ,
+        :cummingtonite ,
+        :cumulate ,
+        :cuprite ,
+        :cyclic ,
+        :dark ,
+        :diapiric ,
+        :diopside ,
+        :dolomite ,
+        :dolomitic ,
+        :enstatite ,
+        :epiclastic ,
+        :epidote ,
+        :equigranular ,
+        :eutaxitic ,
+        :extrusive ,
+        :fayalite ,
+        :feldspar ,
+        :feldspathic ,
+        :feldspathoid ,
+        :feldspathoidal ,
+        :felsic ,
+        :ferruginous ,
+        :fiamme ,
+        :fine ,
+        :fine-grained ,
+        :flaggy ,
+        :fluorite ,
+        :foid ,
+        :foliated ,
+        :fractured ,
+        :friable ,
+        :galena ,
+        :garnet ,
+        :glassy ,
+        :glauconite ,
+        :glaucophane ,
+        :goethite ,
+        :gossanous ,
+        :granitic ,
+        :graphite ,
+        :graphitic ,
+        :gritty ,
+        :grossular ,
+        :gypsum ,
+        :halite ,
+        :hematite ,
+        :hematitic ,
+        :heterolithic ,
+        :high-grade ,
+        :high-k ,
+        :high-mg ,
+        :highly-magnetic ,
+        :hornblende ,
+        :illite ,
+        :ilmenite ,
+        :intermediate ,
+        :intrusive ,
+        :jadeite ,
+        :jaspilitic ,
+        :k-feldspar ,
+        :kaolinised ,
+        :kaolinite ,
+        :kyanite ,
+        :labradorite ,
+        :laminated ,
+        :lapilli ,
+        :lateritic ,
+        :laumontite ,
+        :lawsonite ,
+        :layered ,
+        :leached ,
+        :leucite ,
+        :leucocratic ,
+        :light ,
+        :limonitic ,
+        :lineated ,
+        :lithic ,
+        :low-grade ,
+        :low-k ,
+        :mafic ,
+        :magnesian ,
+        :magnesite ,
+        :magnetite ,
+        :malachite ,
+        :marcasite ,
+        :massive ,
+        :matrix-supported ,
+        :medium-k ,
+        :megacrystic ,
+        :melanocratic ,
+        :mesocumulate ,
+        :meta ,
+        :metamorphosed ,
+        :mica ,
+        :micaceous ,
+        :micro ,
+        :microcline ,
+        :microcrystalline ,
+        :migmatitic ,
+        :milky ,
+        :molybdenite ,
+        :monazite ,
+        :monomictic ,
+        :montmorillonite ,
+        :muddy ,
+        :muscovite ,
+        :mylonitic ,
+        :nepheline ,
+        :nodular ,
+        :oligoclase ,
+        :olivine ,
+        :oolitic ,
+        :opal ,
+        :opaque-mineral ,
+        :organic ,
+        :ortho ,
+        :orthoamphibole ,
+        :orthoclase ,
+        :orthocumulate ,
+        :orthopyroxene ,
+        :oxidised ,
+        :pale ,
+        :para ,
+        :pebbly ,
+        :pelitic ,
+        :peralkaline ,
+        :phlogopite ,
+        :phosphate ,
+        :phosphatic ,
+        :picro ,
+        :pigeonite ,
+        :pisolitic ,
+        :plagioclase ,
+        :poddy ,
+        :poikilitic ,
+        :polymict ,
+        :poor ,
+        :poorly-sorted ,
+        :porous ,
+        :porphyritic ,
+        :potassic ,
+        :prehnite ,
+        :psammitic ,
+        :pseudobrecciated ,
+        :pumpellyite ,
+        :pyrite ,
+        :pyritic ,
+        :pyroclastic ,
+        :pyrope ,
+        :pyrophyllite ,
+        :pyroxene ,
+        :pyrrhotite ,
+        :quartz ,
+        :quartzo-feldspathic ,
+        :radiolarian ,
+        :recrystallised ,
+        :residual ,
+        :resinous ,
+        :retrograde ,
+        :reworked ,
+        :rhodonite ,
+        :rhythmic-layered ,
+        :rich ,
+        :rutile ,
+        :sandy ,
+        :sanidine ,
+        :scapolite ,
+        :scheelite ,
+        :schistose ,
+        :schorl ,
+        :sericite ,
+        :sericitic ,
+        :serpentine ,
+        :sheared ,
+        :siderite ,
+        :siliceous ,
+        :silicified ,
+        :sillimanite ,
+        :silty ,
+        :sodic ,
+        :specular ,
+        :spessartine ,
+        :sphalerite ,
+        :spinel ,
+        :staurolite ,
+        :stibnite ,
+        :stilpnomelane ,
+        :stromatilitic ,
+        :sulphide ,
+        :sulphidic ,
+        :talc ,
+        :tephri ,
+        :tholeiitic ,
+        :titanite ,
+        :topaz ,
+        :tourmaline ,
+        :trachy ,
+        :tremolite ,
+        :tridymite ,
+        :tuffaceous ,
+        :ultrabasic ,
+        :ultramafic ,
+        :ulvospinel ,
+        :undifferentiated ,
+        :uranium ,
+        :veined ,
+        :vermiculite ,
+        :vesicular ,
+        :vesuvianite ,
+        :vitric ,
+        :volcanic ,
+        :volcaniclastic ,
+        :weathered ,
+        :welded ,
+        :zeolite ,
+        :zircon ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Lithology Qualifier"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

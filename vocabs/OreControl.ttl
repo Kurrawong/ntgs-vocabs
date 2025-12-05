@@ -1,0 +1,143 @@
+PREFIX : <https://linked.data.gov.au/def/ore-body-shape/>
+PREFIX cs: <https://linked.data.gov.au/def/ore-body-shape>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:caldera
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "caldera"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "caldera"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cleavage
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "cleavage"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "cleavage"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:diatreme
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "diatreme"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "diatreme"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:dome-complex
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "dome complex"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "dome complex"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fault
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "fault"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "fault"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fold
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "fold"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "fold"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:graben
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "graben"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "graben"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:host-rock
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "host rock"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "host rock"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:joint
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "joint"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "joint"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:ring-structures
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "ring structures"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "ring structures"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:shear
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "shear"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "shear"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:unconformity
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "unconformity"@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "unconformity"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Ore Control"@en ;
+    skos:hasTopConcept
+        :caldera ,
+        :cleavage ,
+        :diatreme ,
+        :dome-complex ,
+        :fault ,
+        :fold ,
+        :graben ,
+        :host-rock ,
+        :joint ,
+        :ring-structures ,
+        :shear ,
+        :unconformity ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Ore Control"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

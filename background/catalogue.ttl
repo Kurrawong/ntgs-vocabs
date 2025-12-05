@@ -1,18 +1,18 @@
 PREFIX dcat: <http://www.w3.org/ns/dcat#>
-PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX schema: <https://schema.org/>
-PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://linked.data.gov.au/dataset/ntgs-vocabs>
     a dcat:Catalog ;
-    dcterms:hasPart <https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/horizontalresolutionrange> ;
     schema:codeRepository "https://github.com/kurrawong/ntgs-vocabs" ;
     schema:contributor <https://kurrawong.ai> ;
     schema:creator <https://linked.data.gov.au/org/ntgs> ;
-    schema:dateCreated "2017"^^xsd:gYear ;
-    schema:dateModified "2025-06-11"^^xsd:date ;
+    schema:dateCreated "2025-11-15"^^xsd:gYear ;
+    schema:dateModified "2025-12-05"^^xsd:date ;
     schema:description "NTGS's vocabularies of controlled terms from the Northern Territory Geological Survey" ;
+    schema:hasPart
+        <https://linked.data.gov.au/def/age-relative-mineral> ,
+        <https://linked.data.gov.au/def/cox-classification> ;
     schema:name "NTGS Vocabularies" ;
     schema:publisher <https://linked.data.gov.au/org/ntgs> ;
 .

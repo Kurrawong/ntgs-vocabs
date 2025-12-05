@@ -1,0 +1,1068 @@
+PREFIX : <https://linked.data.gov.au/def/cox-classification/>
+PREFIX cs: <https://linked.data.gov.au/def/cox-classification>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+:alaskan-pge
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Alaskan PGE"@en ;
+    skos:inScheme cs: ;
+    skos:notation "1"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Alaskan PGE"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:alluvial-placer-sn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Alluvial placer Sn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "2"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Alluvial placer Sn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:almaden-hg
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Almaden Hg"@en ;
+    skos:inScheme cs: ;
+    skos:notation "3"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Almaden Hg"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:alpine-type-podiform-chromite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Alpine type podiform chromite"@en ;
+    skos:inScheme cs: ;
+    skos:notation "4"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Alpine type podiform chromite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:anorthosite-ti
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Anorthosite Ti"@en ;
+    skos:inScheme cs: ;
+    skos:notation "5"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Anorthosite Ti"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:au-ag-te-veins
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Au-Ag-Te veins"@en ;
+    skos:inScheme cs: ;
+    skos:notation "6"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Au-Ag-Te veins"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:basaltic-cu
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Basaltic Cu"@en ;
+    skos:inScheme cs: ;
+    skos:notation "7"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Basaltic Cu"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:besshi-massive-sulphide
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Besshi massive sulphide"@en ;
+    skos:inScheme cs: ;
+    skos:notation "8"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Besshi massive sulphide"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:blackbird-co-cu
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Blackbird Co-Cu"@en ;
+    skos:inScheme cs: ;
+    skos:notation "9"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Blackbird Co-Cu"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:carbonate-hosted-asbestos
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Carbonate-hosted asbestos"@en ;
+    skos:inScheme cs: ;
+    skos:notation "10"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Carbonate-hosted asbestos"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:carbonate-hosted-pb-zn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Carbonate-hosted Pb-Zn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "11"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Carbonate-hosted Pb-Zn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:carbonate-hosted-zn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Carbonate-hosted Zn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "12"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Carbonate-hosted Zn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:carbonatite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Carbonatite"@en ;
+    skos:inScheme cs: ;
+    skos:notation "13"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Carbonatite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:climax-mo
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Climax Mo"@en ;
+    skos:inScheme cs: ;
+    skos:notation "14"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Climax Mo"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:comstock-epithermal-veins
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Comstock epithermal veins"@en ;
+    skos:inScheme cs: ;
+    skos:notation "15"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Comstock epithermal veins"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:creede-epithermal-veins
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Creede epithermal veins"@en ;
+    skos:inScheme cs: ;
+    skos:notation "16"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Creede epithermal veins"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cu-skarn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Cu skarn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "17"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Cu skarn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:cyprus-massive-sulphide
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Cyprus massive sulphide"@en ;
+    skos:inScheme cs: ;
+    skos:notation "18"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Cyprus massive sulphide"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:detachment-fault-related-polymetallic-deposits
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Detachment-fault related polymetallic deposits"@en ;
+    skos:inScheme cs: ;
+    skos:notation "19"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Detachment-fault related polymetallic deposits"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:diamond-pipes
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Diamond pipes"@en ;
+    skos:inScheme cs: ;
+    skos:notation "20"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Diamond pipes"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:diamond-placers
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Diamond placers"@en ;
+    skos:inScheme cs: ;
+    skos:notation "21"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Diamond placers"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:distal-disseminated-ag-au
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Distal disseminated Ag-Au"@en ;
+    skos:inScheme cs: ;
+    skos:notation "22"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Distal disseminated Ag-Au"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:duluth-cu-ni-pge
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Duluth Cu-Ni-PGE"@en ;
+    skos:inScheme cs: ;
+    skos:notation "23"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Duluth Cu-Ni-PGE"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:dunitic-ni-cu
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Dunitic Ni-Cu"@en ;
+    skos:inScheme cs: ;
+    skos:notation "24"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Dunitic Ni-Cu"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:emerald-veins
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Emerald veins"@en ;
+    skos:inScheme cs: ;
+    skos:notation "25"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Emerald veins"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:epithermal-mn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Epithermal Mn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "26"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Epithermal Mn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:epithermal-quartz-alunite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Epithermal quartz-alunite"@en ;
+    skos:inScheme cs: ;
+    skos:notation "27"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Epithermal quartz-alunite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fe-skarn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Fe skarn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "28"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Fe skarn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:fluorspar-deposits
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Fluorspar deposits"@en ;
+    skos:inScheme cs: ;
+    skos:notation "29"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Fluorspar deposits"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:gold-in-flat-faults
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Gold in flat faults"@en ;
+    skos:inScheme cs: ;
+    skos:notation "30"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Gold in flat faults"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:homestake-au
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Homestake Au"@en ;
+    skos:inScheme cs: ;
+    skos:notation "31"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Homestake Au"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:hot-spring-au-ag
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Hot spring Au-Ag"@en ;
+    skos:inScheme cs: ;
+    skos:notation "32"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Hot spring Au-Ag"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:hot-spring-hg
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Hot spring Hg"@en ;
+    skos:inScheme cs: ;
+    skos:notation "33"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Hot spring Hg"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:karst-type-bauxite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Karst type bauxite"@en ;
+    skos:inScheme cs: ;
+    skos:notation "34"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Karst type bauxite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:kipushi-cu-pb-zn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Kipushi Cu-Pb-Zn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "35"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Kipushi Cu-Pb-Zn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:komatiitic-ni-cu
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Komatiitic Ni-Cu"@en ;
+    skos:inScheme cs: ;
+    skos:notation "36"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Komatiitic Ni-Cu"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:lacustrine-mn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Lacustrine Mn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "37"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Lacustrine Mn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:laterite-type-bauxite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Laterite type bauxite"@en ;
+    skos:inScheme cs: ;
+    skos:notation "38"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Laterite type bauxite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:lateritic-ni
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Lateritic Ni"@en ;
+    skos:inScheme cs: ;
+    skos:notation "39"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Lateritic Ni"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:low-sulphide-au-quartz-veins
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Low-sulphide Au-quartz veins"@en ;
+    skos:inScheme cs: ;
+    skos:notation "40"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Low-sulphide Au-quartz veins"@en ;
+    skos:topConceptOf cs: ;
+.
+
+<https://linked.data.gov.au/def/cox-classification/noril'sk-cu-ni-pge>
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Noril'sk Cu-Ni-PGE"@en ;
+    skos:inScheme cs: ;
+    skos:notation "41"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Noril'sk Cu-Ni-PGE"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:olympic-dam-cu-u-au
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Olympic Dam Cu-U-Au"@en ;
+    skos:inScheme cs: ;
+    skos:notation "42"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Olympic Dam Cu-U-Au"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:oolitic-ironstones
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Oolitic ironstones"@en ;
+    skos:inScheme cs: ;
+    skos:notation "43"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Oolitic ironstones"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:placer-au-pge
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Placer Au-PGE"@en ;
+    skos:inScheme cs: ;
+    skos:notation "44"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Placer Au-PGE"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:placer-pge-au
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Placer PGE-Au"@en ;
+    skos:inScheme cs: ;
+    skos:notation "45"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Placer PGE-Au"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:playa-evaporite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Playa evaporite"@en ;
+    skos:inScheme cs: ;
+    skos:notation "46"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Playa evaporite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:polymetallic-cu-pb-zn-ag-veins
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Polymetallic Cu-Pb-Zn-Ag veins"@en ;
+    skos:inScheme cs: ;
+    skos:notation "47"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Polymetallic Cu-Pb-Zn-Ag veins"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:polymetallic-replacement
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Polymetallic replacement"@en ;
+    skos:inScheme cs: ;
+    skos:notation "48"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Polymetallic replacement"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:porphyry-cu
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Porphyry Cu"@en ;
+    skos:inScheme cs: ;
+    skos:notation "49"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Porphyry Cu"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:porphyry-cu-au
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Porphyry Cu-Au"@en ;
+    skos:inScheme cs: ;
+    skos:notation "51"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Porphyry Cu-Au"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:porphyry-cu-mo
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Porphyry Cu-Mo"@en ;
+    skos:inScheme cs: ;
+    skos:notation "52"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Porphyry Cu-Mo"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:porphyry-cu-skarn-related
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Porphyry Cu, skarn related"@en ;
+    skos:inScheme cs: ;
+    skos:notation "50"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Porphyry Cu, skarn related"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:porphyry-mo-low-f
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Porphyry Mo, low F"@en ;
+    skos:inScheme cs: ;
+    skos:notation "53"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Porphyry Mo, low F"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:porphyry-sn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Porphyry Sn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "54"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Porphyry Sn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:quartz-pebble-conglomerate-u
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Quartz pebble conglomerate U"@en ;
+    skos:inScheme cs: ;
+    skos:notation "55"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Quartz pebble conglomerate U"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:replacement-mn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Replacement Mn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "56"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Replacement Mn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:replacement-sn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Replacement Sn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "57"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Replacement Sn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:rhyolite-hosted-sn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Rhyolite-hosted Sn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "58"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Rhyolite-hosted Sn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sado-epithermal-veins
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sado epithermal veins"@en ;
+    skos:inScheme cs: ;
+    skos:notation "59"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Sado epithermal veins"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sandstone-hosted-pb-zn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sandstone-hosted Pb-Zn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "61"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Sandstone-hosted Pb-Zn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sandstone-u
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sandstone U"@en ;
+    skos:inScheme cs: ;
+    skos:notation "60"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Sandstone U"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sediment-hosted-cu
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sediment-hosted Cu"@en ;
+    skos:inScheme cs: ;
+    skos:notation "65"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Sediment-hosted Cu"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sediment-hosted-zn-pb
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sediment-hosted Zn-Pb"@en ;
+    skos:inScheme cs: ;
+    skos:notation "66"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Sediment-hosted Zn-Pb"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sedimentary-fe-formation
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sedimentary Fe formation"@en ;
+    skos:inScheme cs: ;
+    skos:notation "62"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Sedimentary Fe formation"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sedimentary-hosted-au-ag
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sedimentary-hosted Au-Ag"@en ;
+    skos:inScheme cs: ;
+    skos:notation "64"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Sedimentary-hosted Au-Ag"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sedimentary-mn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sedimentary Mn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "63"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Sedimentary Mn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:serpentine-hosted-asbestos
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Serpentine-hosted asbestos"@en ;
+    skos:inScheme cs: ;
+    skos:notation "67"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Serpentine-hosted asbestos"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:shoreline-placer-ti
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Shoreline placer Ti"@en ;
+    skos:inScheme cs: ;
+    skos:notation "68"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Shoreline placer Ti"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:silica-carbonate-hg
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Silica-carbonate Hg"@en ;
+    skos:inScheme cs: ;
+    skos:notation "69"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Silica-carbonate Hg"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:simple-sb
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Simple Sb"@en ;
+    skos:inScheme cs: ;
+    skos:notation "70"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Simple Sb"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sn-greisen
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sn greisen"@en ;
+    skos:inScheme cs: ;
+    skos:notation "71"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Sn greisen"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sn-polymetallic-veins
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sn-polymetallic veins"@en ;
+    skos:inScheme cs: ;
+    skos:notation "74"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Sn-polymetallic veins"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sn-skarn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sn skarn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "72"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Sn skarn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sn-ta-pegmatites
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sn-Ta pegmatites"@en ;
+    skos:inScheme cs: ;
+    skos:notation "75"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Sn-Ta pegmatites"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:sn-veins
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Sn veins"@en ;
+    skos:inScheme cs: ;
+    skos:notation "73"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Sn veins"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:solution-collapse-breccia-pipe-uranium-deposits
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Solution-collapse breccia pipe uranium deposits"@en ;
+    skos:inScheme cs: ;
+    skos:notation "76"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Solution-collapse breccia pipe uranium deposits"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:stratiform-barite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Stratiform barite"@en ;
+    skos:inScheme cs: ;
+    skos:notation "77"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Stratiform barite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:stratiform-mafic-umafic-cr-bushveld
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Stratiform mafic-u/mafic Cr (Bushveld)"@en ;
+    skos:inScheme cs: ;
+    skos:notation "78"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Stratiform mafic-u/mafic Cr (Bushveld)"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:stratiform-mafic-umafic-fe-ti-v-bushveld-fe-ti-v
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Stratiform mafic-u/mafic Fe-Ti-V (Bushveld Fe-Ti-V"@en ;
+    skos:inScheme cs: ;
+    skos:notation "79"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Stratiform mafic-u/mafic Fe-Ti-V (Bushveld Fe-Ti-V"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:stratiform-mafic-umafic-ni-cu-stillwater
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Stratiform mafic-u/mafic Ni-Cu (Stillwater)"@en ;
+    skos:inScheme cs: ;
+    skos:notation "80"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Stratiform mafic-u/mafic Ni-Cu (Stillwater)"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:stratiform-mafic-umafic-pge-merensky-reef
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Stratiform mafic-u/mafic PGE (Merensky Reef)"@en ;
+    skos:inScheme cs: ;
+    skos:notation "81"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Stratiform mafic-u/mafic PGE (Merensky Reef)"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:synorogenic-synvolcanic-ni-cu
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Synorogenic-synvolcanic Ni-Cu"@en ;
+    skos:inScheme cs: ;
+    skos:notation "82"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Synorogenic-synvolcanic Ni-Cu"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:thorium-rare-earth-veins
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Thorium-rare earth veins"@en ;
+    skos:inScheme cs: ;
+    skos:notation "83"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Thorium-rare earth veins"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:unconformity-u-au
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Unconformity U-Au"@en ;
+    skos:inScheme cs: ;
+    skos:notation "84"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Unconformity U-Au"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:upwelling-type-phosphate
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Upwelling type phosphate"@en ;
+    skos:inScheme cs: ;
+    skos:notation "85"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Upwelling type phosphate"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:volcanic-hosted-cu-as-sb
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Volcanic-hosted Cu-As-Sb"@en ;
+    skos:inScheme cs: ;
+    skos:notation "86"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Volcanic-hosted Cu-As-Sb"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:volcanic-hosted-magnetite
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Volcanic-hosted magnetite"@en ;
+    skos:inScheme cs: ;
+    skos:notation "87"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Volcanic-hosted magnetite"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:volcanogenic-iron-formation
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Volcanogenic iron formation"@en ;
+    skos:inScheme cs: ;
+    skos:notation "88"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Volcanogenic iron formation"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:volcanogenic-massive-sulphide
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Volcanogenic massive sulphide"@en ;
+    skos:inScheme cs: ;
+    skos:notation "89"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Volcanogenic massive sulphide"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:volcanogenic-mn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Volcanogenic Mn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "90"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Volcanogenic Mn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:volcanogenic-u
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Volcanogenic U"@en ;
+    skos:inScheme cs: ;
+    skos:notation "91"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Volcanogenic U"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:w-skarn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "W skarn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "92"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "W skarn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:w-veins
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "W veins"@en ;
+    skos:inScheme cs: ;
+    skos:notation "93"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "W veins"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:warm-current-type-phosphate
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Warm-current type phosphate"@en ;
+    skos:inScheme cs: ;
+    skos:notation "94"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Warm-current type phosphate"@en ;
+    skos:topConceptOf cs: ;
+.
+
+:zn-pb-skarn
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Zn-Pb skarn"@en ;
+    skos:inScheme cs: ;
+    skos:notation "95"^^<https://linked.data.gov.au/org/ntgs/datatype/cox-classification> ;
+    skos:prefLabel "Zn-Pb skarn"@en ;
+    skos:topConceptOf cs: ;
+.
+
+cs:
+    a skos:ConceptScheme ;
+    owl:versionIRI :1.0 ;
+    skos:definition "Cox Classification"@en ;
+    skos:hasTopConcept
+        :alaskan-pge ,
+        :alluvial-placer-sn ,
+        :almaden-hg ,
+        :alpine-type-podiform-chromite ,
+        :anorthosite-ti ,
+        :au-ag-te-veins ,
+        :basaltic-cu ,
+        :besshi-massive-sulphide ,
+        :blackbird-co-cu ,
+        :carbonate-hosted-asbestos ,
+        :carbonate-hosted-pb-zn ,
+        :carbonate-hosted-zn ,
+        :carbonatite ,
+        :climax-mo ,
+        :comstock-epithermal-veins ,
+        :creede-epithermal-veins ,
+        :cu-skarn ,
+        :cyprus-massive-sulphide ,
+        :detachment-fault-related-polymetallic-deposits ,
+        :diamond-pipes ,
+        :diamond-placers ,
+        :distal-disseminated-ag-au ,
+        :duluth-cu-ni-pge ,
+        :dunitic-ni-cu ,
+        :emerald-veins ,
+        :epithermal-mn ,
+        :epithermal-quartz-alunite ,
+        :fe-skarn ,
+        :fluorspar-deposits ,
+        :gold-in-flat-faults ,
+        :homestake-au ,
+        :hot-spring-au-ag ,
+        :hot-spring-hg ,
+        :karst-type-bauxite ,
+        :kipushi-cu-pb-zn ,
+        :komatiitic-ni-cu ,
+        :lacustrine-mn ,
+        :laterite-type-bauxite ,
+        :lateritic-ni ,
+        :low-sulphide-au-quartz-veins ,
+        <https://linked.data.gov.au/def/cox-classification/noril'sk-cu-ni-pge> ,
+        :olympic-dam-cu-u-au ,
+        :oolitic-ironstones ,
+        :placer-au-pge ,
+        :placer-pge-au ,
+        :playa-evaporite ,
+        :polymetallic-cu-pb-zn-ag-veins ,
+        :polymetallic-replacement ,
+        :porphyry-cu ,
+        :porphyry-cu-au ,
+        :porphyry-cu-mo ,
+        :porphyry-cu-skarn-related ,
+        :porphyry-mo-low-f ,
+        :porphyry-sn ,
+        :quartz-pebble-conglomerate-u ,
+        :replacement-mn ,
+        :replacement-sn ,
+        :rhyolite-hosted-sn ,
+        :sado-epithermal-veins ,
+        :sandstone-hosted-pb-zn ,
+        :sandstone-u ,
+        :sediment-hosted-cu ,
+        :sediment-hosted-zn-pb ,
+        :sedimentary-fe-formation ,
+        :sedimentary-hosted-au-ag ,
+        :sedimentary-mn ,
+        :serpentine-hosted-asbestos ,
+        :shoreline-placer-ti ,
+        :silica-carbonate-hg ,
+        :simple-sb ,
+        :sn-greisen ,
+        :sn-polymetallic-veins ,
+        :sn-skarn ,
+        :sn-ta-pegmatites ,
+        :sn-veins ,
+        :solution-collapse-breccia-pipe-uranium-deposits ,
+        :stratiform-barite ,
+        :stratiform-mafic-umafic-cr-bushveld ,
+        :stratiform-mafic-umafic-fe-ti-v-bushveld-fe-ti-v ,
+        :stratiform-mafic-umafic-ni-cu-stillwater ,
+        :stratiform-mafic-umafic-pge-merensky-reef ,
+        :synorogenic-synvolcanic-ni-cu ,
+        :thorium-rare-earth-veins ,
+        :unconformity-u-au ,
+        :upwelling-type-phosphate ,
+        :volcanic-hosted-cu-as-sb ,
+        :volcanic-hosted-magnetite ,
+        :volcanogenic-iron-formation ,
+        :volcanogenic-massive-sulphide ,
+        :volcanogenic-mn ,
+        :volcanogenic-u ,
+        :w-skarn ,
+        :w-veins ,
+        :warm-current-type-phosphate ,
+        :zn-pb-skarn ;
+    skos:historyNote "Created from DB reference table" ;
+    skos:prefLabel "Cox Classification"@en ;
+    schema:creator <https://linked.data.gov.au/org/ntgs> ;
+    schema:dateCreated "2025-12-03"^^xsd:date ;
+    schema:dateModified "2025-12-03"^^xsd:date ;
+    schema:keywords <https://linked.data.gov.au/def/gswa-vocabulary-themes/geology> ;
+    schema:publisher <https://linked.data.gov.au/org/ntgs> ;
+    schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
+    schema:version "1.0" ;
+.

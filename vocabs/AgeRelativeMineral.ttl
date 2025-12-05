@@ -66,7 +66,7 @@ cs:
     schema:creator <https://linked.data.gov.au/org/ntgs> ;
     schema:dateCreated "2025-12-03"^^xsd:date ;
     schema:dateModified "2025-12-03"^^xsd:date ;
-    schema:keywords <https://linked.data.gov.au/def/gswa-vocabulary-themes/geology> ;
+    schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
     schema:publisher <https://linked.data.gov.au/org/ntgs> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;
     schema:version "1.0" ;

@@ -1,7 +1,7 @@
 from pathlib import Path
 from datetime import datetime
 from rdflib import Graph, URIRef, Literal
-from rdflib.namespace import RDF, SDO, SKOS, XSD
+from rdflib.namespace import DCTERMS, RDF, SDO, SKOS, XSD
 from vocexcel.convert import excel_to_rdf
 
 vocexcel_folder = Path(__file__).parent / "vocexcel"
@@ -31,7 +31,7 @@ catalogue_iri = URIRef("https://linked.data.gov.au/dataset/ntgs-vocabs")
 
 g = Graph().parse(catalogue_file)
 for cs_iri in cs_iris:
-    g.add((catalogue_iri, SDO.hasPart, cs_iri))
+    g.add((catalogue_iri, DCTERMS.hasPart, cs_iri))
 g.remove((catalogue_iri, SDO.dateModified, None))
 g.add((catalogue_iri, SDO.dateModified, Literal(datetime.now().isoformat(), datatype=XSD.date)))
 g.serialize(destination=catalogue_file, format="longturtle")

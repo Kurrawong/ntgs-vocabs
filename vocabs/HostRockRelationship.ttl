@@ -1,5 +1,5 @@
-PREFIX : <https://linked.data.gov.au/def/grain-size/>
-PREFIX cs: <https://linked.data.gov.au/def/grain-size>
+PREFIX : <https://linked.data.gov.au/def/host-rock-relationship/>
+PREFIX cs: <https://linked.data.gov.au/def/host-rock-relationship>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX schema: <https://schema.org/>

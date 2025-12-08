@@ -1,538 +1,538 @@
-PREFIX : <https://linked.data.gov.au/def/model-genesis/>
-PREFIX cs: <https://linked.data.gov.au/def/model-genesis>
+PREFIX cs: <https://linked.data.gov.au/def/model-genesis/>
+PREFIX cs1: <https://linked.data.gov.au/def/model-genesis>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX schema: <https://schema.org/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-:aeolian
+cs:aeolian
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :mechanical ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:mechanical ;
     skos:definition "aeolian"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "aeolian"@en ;
 .
 
-:beach
+cs:beach
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :mechanical ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:mechanical ;
     skos:definition "beach"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "beach"@en ;
 .
 
-:bedded-mn
+cs:bedded-mn
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :exhalative ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:exhalative ;
     skos:definition "bedded mn"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "bedded mn"@en ;
 .
 
-:besshi
+cs:besshi
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :exhalative ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:exhalative ;
     skos:definition "besshi"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "besshi"@en ;
 .
 
-:carbonate-pb-zn-cu
+cs:carbonate-pb-zn-cu
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :low-temperature-fluids ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:low-temperature-fluids ;
     skos:definition "carbonate Pb-Zn-Cu"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "carbonate Pb-Zn-Cu"@en ;
 .
 
-:colluvial
+cs:colluvial
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :mechanical ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:mechanical ;
     skos:definition "colluvial"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "colluvial"@en ;
 .
 
-:cyprus
+cs:cyprus
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :exhalative ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:exhalative ;
     skos:definition "cyprus"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "cyprus"@en ;
 .
 
-:eluvial
+cs:eluvial
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :mechanical ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:mechanical ;
     skos:definition "eluvial"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "eluvial"@en ;
 .
 
-:fossil-placer-fluvial
+cs:fossil-placer-fluvial
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :mechanical ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:mechanical ;
     skos:definition "fossil placer (fluvial)"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "fossil placer (fluvial)"@en ;
 .
 
-:greisen
+cs:greisen
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :hydrothermal ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:hydrothermal ;
     skos:definition "greisen"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "greisen"@en ;
 .
 
-:hot-spring
+cs:hot-spring
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :hydrothermal ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:hydrothermal ;
     skos:definition "hot spring"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "hot spring"@en ;
 .
 
-:intrusive-related
+cs:intrusive-related
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :hydrothermal ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:hydrothermal ;
     skos:definition "intrusive related"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "intrusive related"@en ;
 .
 
-:iron-formation
+cs:iron-formation
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :sedimentary ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:sedimentary ;
     skos:definition "iron formation"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "iron formation"@en ;
 .
 
-:ironstone-hosted
+cs:ironstone-hosted
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :hydrothermal ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:hydrothermal ;
     skos:definition "ironstone hosted"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "ironstone hosted"@en ;
 .
 
-:kimberlite-pipe
+cs:kimberlite-pipe
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :magmatic ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:magmatic ;
     skos:definition "kimberlite pipe"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "kimberlite pipe"@en ;
 .
 
-:kuroko
+cs:kuroko
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :exhalative ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:exhalative ;
     skos:definition "kuroko"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "kuroko"@en ;
 .
 
-:lacustrine
+cs:lacustrine
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :mechanical ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:mechanical ;
     skos:definition "lacustrine"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "lacustrine"@en ;
 .
 
-:laterite
+cs:laterite
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :residual ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:residual ;
     skos:definition "laterite"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "laterite"@en ;
 .
 
-:layered-intrusion
+cs:layered-intrusion
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :magmatic ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:magmatic ;
     skos:definition "layered intrusion"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "layered intrusion"@en ;
 .
 
-:low-temperature-copper
+cs:low-temperature-copper
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :low-temperature-fluids ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:low-temperature-fluids ;
     skos:definition "low temperature copper"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "low temperature copper"@en ;
 .
 
-:magnesite
+cs:magnesite
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :sedimentary ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:sedimentary ;
     skos:definition "magnesite"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "magnesite"@en ;
 .
 
-:manganese
+cs:manganese
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :sedimentary ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:sedimentary ;
     skos:definition "manganese"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "manganese"@en ;
 .
 
-:modern-placer-fluvial
+cs:modern-placer-fluvial
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :mechanical ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:mechanical ;
     skos:definition "modern placer (fluvial)"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "modern placer (fluvial)"@en ;
 .
 
-:not-obviously-intrusive-related
+cs:not-obviously-intrusive-related
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :hydrothermal ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:hydrothermal ;
     skos:definition "not obviously intrusive related"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "not obviously intrusive related"@en ;
 .
 
-:ophiolite-related
+cs:ophiolite-related
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :magmatic ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:magmatic ;
     skos:definition "ophiolite related"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "ophiolite related"@en ;
 .
 
-:other-replacement
+cs:other-replacement
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :hydrothermal ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:hydrothermal ;
     skos:definition "other replacement"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "other replacement"@en ;
 .
 
-:pegmatite
+cs:pegmatite
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :hydrothermal ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:hydrothermal ;
     skos:definition "pegmatite"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "pegmatite"@en ;
 .
 
-:phosphate
+cs:phosphate
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :sedimentary ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:sedimentary ;
     skos:definition "phosphate"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "phosphate"@en ;
 .
 
-:porphyry
+cs:porphyry
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :hydrothermal ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:hydrothermal ;
     skos:definition "porphyry"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "porphyry"@en ;
 .
 
-:precipitates
+cs:precipitates
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :low-temperature-fluids ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:low-temperature-fluids ;
     skos:definition "precipitates"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "precipitates"@en ;
 .
 
-:regional-metamorphic
+cs:regional-metamorphic
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
+    rdfs:isDefinedBy cs1: ;
     skos:definition "regional metamorphic"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "regional metamorphic"@en ;
-    skos:topConceptOf cs: ;
+    skos:topConceptOf cs1: ;
 .
 
-:roll-front-uranium
+cs:roll-front-uranium
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :low-temperature-fluids ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:low-temperature-fluids ;
     skos:definition "roll front uranium"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "roll front uranium"@en ;
 .
 
-:secondary-enrichment
+cs:secondary-enrichment
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :residual ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:residual ;
     skos:definition "secondary enrichment"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "secondary enrichment"@en ;
 .
 
-:sedex
+cs:sedex
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :exhalative ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:exhalative ;
     skos:definition "sedex"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "sedex"@en ;
 .
 
-:shear-hosted
+cs:shear-hosted
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :hydrothermal ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:hydrothermal ;
     skos:definition "shear hosted"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "shear hosted"@en ;
 .
 
-:silica-clay-replacement
+cs:silica-clay-replacement
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :hydrothermal ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:hydrothermal ;
     skos:definition "silica-clay replacement"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "silica-clay replacement"@en ;
 .
 
-:skarn
+cs:skarn
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :hydrothermal ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:hydrothermal ;
     skos:definition "skarn"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "skarn"@en ;
 .
 
-:stockwork
+cs:stockwork
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :hydrothermal ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:hydrothermal ;
     skos:definition "stockwork"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "stockwork"@en ;
 .
 
-:sublimation
+cs:sublimation
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
+    rdfs:isDefinedBy cs1: ;
     skos:definition "sublimation"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "sublimation"@en ;
-    skos:topConceptOf cs: ;
+    skos:topConceptOf cs1: ;
 .
 
-:surficial-enrichment
+cs:surficial-enrichment
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :residual ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:residual ;
     skos:definition "surficial enrichment"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "surficial enrichment"@en ;
 .
 
-:synorogenic-intrusions
+cs:synorogenic-intrusions
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :magmatic ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:magmatic ;
     skos:definition "synorogenic intrusions"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "synorogenic intrusions"@en ;
 .
 
-:unconformity-related
+cs:unconformity-related
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :low-temperature-fluids ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:low-temperature-fluids ;
     skos:definition "unconformity related"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "unconformity related"@en ;
 .
 
-:vein
+cs:vein
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :hydrothermal ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:hydrothermal ;
     skos:definition "vein"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "vein"@en ;
 .
 
-:volcanic
+cs:volcanic
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
-    skos:broader :magmatic ;
+    rdfs:isDefinedBy cs1: ;
+    skos:broader cs:magmatic ;
     skos:definition "volcanic"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:prefLabel "volcanic"@en ;
 .
 
-:residual
+cs:residual
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
+    rdfs:isDefinedBy cs1: ;
     skos:definition "residual"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:narrower
-        :laterite ,
-        :secondary-enrichment ,
-        :surficial-enrichment ;
+        cs:laterite ,
+        cs:secondary-enrichment ,
+        cs:surficial-enrichment ;
     skos:prefLabel "residual"@en ;
-    skos:topConceptOf cs: ;
+    skos:topConceptOf cs1: ;
 .
 
-:sedimentary
+cs:sedimentary
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
+    rdfs:isDefinedBy cs1: ;
     skos:definition "sedimentary"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:narrower
-        :iron-formation ,
-        :magnesite ,
-        :manganese ,
-        :phosphate ;
+        cs:iron-formation ,
+        cs:magnesite ,
+        cs:manganese ,
+        cs:phosphate ;
     skos:prefLabel "sedimentary"@en ;
-    skos:topConceptOf cs: ;
+    skos:topConceptOf cs1: ;
 .
 
-:exhalative
+cs:exhalative
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
+    rdfs:isDefinedBy cs1: ;
     skos:definition "exhalative"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:narrower
-        :bedded-mn ,
-        :besshi ,
-        :cyprus ,
-        :kuroko ,
-        :sedex ;
+        cs:bedded-mn ,
+        cs:besshi ,
+        cs:cyprus ,
+        cs:kuroko ,
+        cs:sedex ;
     skos:prefLabel "exhalative"@en ;
-    skos:topConceptOf cs: ;
+    skos:topConceptOf cs1: ;
 .
 
-:low-temperature-fluids
+cs:low-temperature-fluids
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
+    rdfs:isDefinedBy cs1: ;
     skos:definition "low temperature fluids"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:narrower
-        :carbonate-pb-zn-cu ,
-        :low-temperature-copper ,
-        :precipitates ,
-        :roll-front-uranium ,
-        :unconformity-related ;
+        cs:carbonate-pb-zn-cu ,
+        cs:low-temperature-copper ,
+        cs:precipitates ,
+        cs:roll-front-uranium ,
+        cs:unconformity-related ;
     skos:prefLabel "low temperature fluids"@en ;
-    skos:topConceptOf cs: ;
+    skos:topConceptOf cs1: ;
 .
 
-:magmatic
+cs:magmatic
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
+    rdfs:isDefinedBy cs1: ;
     skos:definition "magmatic"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:narrower
-        :kimberlite-pipe ,
-        :layered-intrusion ,
-        :ophiolite-related ,
-        :synorogenic-intrusions ,
-        :volcanic ;
+        cs:kimberlite-pipe ,
+        cs:layered-intrusion ,
+        cs:ophiolite-related ,
+        cs:synorogenic-intrusions ,
+        cs:volcanic ;
     skos:prefLabel "magmatic"@en ;
-    skos:topConceptOf cs: ;
+    skos:topConceptOf cs1: ;
 .
 
-:mechanical
+cs:mechanical
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
+    rdfs:isDefinedBy cs1: ;
     skos:definition "mechanical"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:narrower
-        :aeolian ,
-        :beach ,
-        :colluvial ,
-        :eluvial ,
-        :fossil-placer-fluvial ,
-        :lacustrine ,
-        :modern-placer-fluvial ;
+        cs:aeolian ,
+        cs:beach ,
+        cs:colluvial ,
+        cs:eluvial ,
+        cs:fossil-placer-fluvial ,
+        cs:lacustrine ,
+        cs:modern-placer-fluvial ;
     skos:prefLabel "mechanical"@en ;
-    skos:topConceptOf cs: ;
+    skos:topConceptOf cs1: ;
 .
 
-:hydrothermal
+cs:hydrothermal
     a skos:Concept ;
-    rdfs:isDefinedBy cs: ;
+    rdfs:isDefinedBy cs1: ;
     skos:definition "hydrothermal"@en ;
-    skos:inScheme cs: ;
+    skos:inScheme cs1: ;
     skos:narrower
-        :greisen ,
-        :hot-spring ,
-        :intrusive-related ,
-        :ironstone-hosted ,
-        :not-obviously-intrusive-related ,
-        :other-replacement ,
-        :pegmatite ,
-        :porphyry ,
-        :shear-hosted ,
-        :silica-clay-replacement ,
-        :skarn ,
-        :stockwork ,
-        :vein ;
+        cs:greisen ,
+        cs:hot-spring ,
+        cs:intrusive-related ,
+        cs:ironstone-hosted ,
+        cs:not-obviously-intrusive-related ,
+        cs:other-replacement ,
+        cs:pegmatite ,
+        cs:porphyry ,
+        cs:shear-hosted ,
+        cs:silica-clay-replacement ,
+        cs:skarn ,
+        cs:stockwork ,
+        cs:vein ;
     skos:prefLabel "hydrothermal"@en ;
-    skos:topConceptOf cs: ;
+    skos:topConceptOf cs1: ;
 .
 
-cs:
+cs1:
     a skos:ConceptScheme ;
-    owl:versionIRI :1.0 ;
-    skos:definition "Model Genesis"@en ;
+    owl:versionIRI cs:1.0 ;
+    skos:definition "Interpretation of the genesis of the mineralisation. The assignment of mineral deposits to genetic categories is subjective and even speculative. The genetic model comprises two components; the General model and Specific model selected from the dictionary"@en ;
     skos:hasTopConcept
-        :exhalative ,
-        :hydrothermal ,
-        :low-temperature-fluids ,
-        :magmatic ,
-        :mechanical ,
-        :regional-metamorphic ,
-        :residual ,
-        :sedimentary ,
-        :sublimation ;
+        cs:exhalative ,
+        cs:hydrothermal ,
+        cs:low-temperature-fluids ,
+        cs:magmatic ,
+        cs:mechanical ,
+        cs:regional-metamorphic ,
+        cs:residual ,
+        cs:sedimentary ,
+        cs:sublimation ;
     skos:historyNote "Created from DB reference table" ;
     skos:prefLabel "Model Genesis"@en ;
     schema:creator <https://linked.data.gov.au/org/ntgs> ;
     schema:dateCreated "2025-12-05"^^xsd:date ;
-    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-08"^^xsd:date ;
     schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
     schema:publisher <https://linked.data.gov.au/org/ntgs> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;

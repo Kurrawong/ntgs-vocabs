@@ -117,7 +117,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 cs:
     a skos:ConceptScheme ;
     owl:versionIRI :1.0 ;
-    skos:definition "Grain Size"@en ;
+    skos:definition "The contact relationship between the mineralised zone and surrounding host rocks"@en ;
     skos:hasTopConcept
         :concordant ,
         :discordant ,
@@ -135,7 +135,7 @@ cs:
     skos:prefLabel "Grain Size"@en ;
     schema:creator <https://linked.data.gov.au/org/ntgs> ;
     schema:dateCreated "2025-12-05"^^xsd:date ;
-    schema:dateModified "2025-12-05"^^xsd:date ;
+    schema:dateModified "2025-12-08"^^xsd:date ;
     schema:keywords <https://linked.data.gov.au/def/earthsci-for/geology> ;
     schema:publisher <https://linked.data.gov.au/org/ntgs> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/submitted> ;

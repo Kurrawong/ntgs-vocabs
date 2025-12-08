@@ -45,12 +45,12 @@ for f in sorted(files):
     print(cs_iri)
     cs_iris.append(cs_iri)
 
-catalogue_file = Path(__file__).parent.parent / "background" / "catalogue.ttl"
-catalogue_iri = URIRef("https://linked.data.gov.au/dataset/ntgs-vocabs")
+# catalogue_file = Path(__file__).parent.parent / "background" / "catalogue.ttl"
+# catalogue_iri = URIRef("https://linked.data.gov.au/dataset/ntgs-vocabs")
 
-g = Graph().parse(catalogue_file)
-for cs_iri in cs_iris:
-    g.add((catalogue_iri, DCTERMS.hasPart, cs_iri))
-g.remove((catalogue_iri, SDO.dateModified, None))
-g.add((catalogue_iri, SDO.dateModified, Literal(datetime.now().isoformat(), datatype=XSD.date)))
-g.serialize(destination=catalogue_file, format="longturtle")
+# g = Graph().parse(catalogue_file)
+# for cs_iri in cs_iris:
+#     g.add((catalogue_iri, DCTERMS.hasPart, cs_iri))
+# g.remove((catalogue_iri, SDO.dateModified, None))
+# g.add((catalogue_iri, SDO.dateModified, Literal(datetime.now().isoformat(), datatype=XSD.date)))
+# g.serialize(destination=catalogue_file, format="longturtle")

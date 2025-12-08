@@ -32,4 +32,9 @@ _Contractor to NTGS_
 
 This listing of the resources in this repository is used by the [Prez System](https://kurrawong.ai/products/prez/) to display the vocabularies correctly.
 
-_coming soon_
+| Resource                                                                          | Role                                                                                                                    | 
+|-----------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
+| Agents:<br />[`background/agents.ttl`](background/agents.ttl)                     | [Incomplete Catalogue and Resource Labels](https://prez.dev/ManifestResourceRoles/IncompleteCatalogueAndResourceLabels) |             
+| Labels:<br />[`background/labels.ttl`](background/labels.ttl)                     | [Incomplete Catalogue and Resource Labels](https://prez.dev/ManifestResourceRoles/IncompleteCatalogueAndResourceLabels) |             
+| Catalogue Definition:<br />[`background/catalogue.ttl`](background/catalogue.ttl) | [Catalogue Data](https://prez.dev/ManifestResourceRoles/CatalogueData)                                                  |             
+| NTGS Vocabs:<br />[`vocabs/*.ttl`](vocabs/*.ttl)                                  | [Resource Data](https://prez.dev/ManifestResourceRoles/ResourceData)                                                    |             

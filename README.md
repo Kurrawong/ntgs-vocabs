@@ -1,7 +1,7 @@
 # NTGS Vocabularies
 
 
-This repository contains the source data for the [Northern Territory Geologicla Survey](https://resourcingtheterritory.nt.gov.au/northern-territory-geological-survey-ntgs) (NTGS)'s  vocabularies, that is managed structured lists of terms.
+This repository contains the source data for the [Northern Territory Geological Survey](https://resourcingtheterritory.nt.gov.au/northern-territory-geological-survey-ntgs) (NTGS)'s  vocabularies, that is managed structured lists of terms.
 
 The vocabularies are formulated according to the [Vocabulary Publication Profile of SKOS](https://linked.data.gov.au/def/vocpub) used for many [Simple Knowledge Organization System (SKOS)](https://www.w3.org/TR/skos-reference/) vocabularies in Australia.
 

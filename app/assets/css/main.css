@@ -1,0 +1,74 @@
+@import 'tailwindcss';
+@import '@nuxt/ui';
+
+/*
+ * NTGS Theme
+ *
+ * Based on ntgs-prez-ui visual identity:
+ *   Primary:    #003b49 (dark teal — header, footer, accents)
+ *   Secondary:  #93a495 (sage green)
+ *   Foreground: #212529 (dark grey text)
+ *   Font:       Lato
+ */
+
+/* ── Primary — dark teal scale (NTGS brand #003b49) ── */
+:root, :host {
+  --ui-color-primary-50: #eef8fa !important;
+  --ui-color-primary-100: #d5eef2 !important;
+  --ui-color-primary-200: #a8dce5 !important;
+  --ui-color-primary-300: #6ec2d0 !important;
+  --ui-color-primary-400: #3a9fb0 !important;
+  --ui-color-primary-500: #1a7a8c !important;
+  --ui-color-primary-600: #005e6e !important;
+  --ui-color-primary-700: #003b49 !important;
+  --ui-color-primary-800: #002f3a !important;
+  --ui-color-primary-900: #00232c !important;
+  --ui-color-primary-950: #001920 !important;
+}
+
+/* ── Neutral — slate with sage tint ── */
+:root, :host {
+  --ui-color-neutral-50: #f7f8f7 !important;
+  --ui-color-neutral-100: #edeeed !important;
+  --ui-color-neutral-200: #d5d8d5 !important;
+  --ui-color-neutral-300: #b0b5b1 !important;
+  --ui-color-neutral-400: #93a495 !important;
+  --ui-color-neutral-500: #6b7a6d !important;
+  --ui-color-neutral-600: #4d5a4f !important;
+  --ui-color-neutral-700: #3a443b !important;
+  --ui-color-neutral-800: #2a322b !important;
+  --ui-color-neutral-900: #212529 !important;
+  --ui-color-neutral-950: #141714 !important;
+}
+
+/* ── Background ── */
+:root {
+  --ui-bg: #ffffff !important;
+  --ui-bg-muted: #f7f8f7 !important;
+  --ui-bg-elevated: #ffffff !important;
+}
+
+/* ── Dark mode ── */
+.dark {
+  --ui-bg: #001920 !important;
+  --ui-bg-muted: #00232c !important;
+  --ui-bg-elevated: #002f3a !important;
+}
+
+/* ── Site header — override Nuxt UI nav text colors on dark teal bg ── */
+header[data-slot="header"] [data-slot="link"],
+header[data-slot="header"] [data-slot="linkLabel"],
+header[data-slot="header"] [data-slot="linkLeadingIcon"] {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+header[data-slot="header"] [data-slot="link"]:hover,
+header[data-slot="header"] [data-slot="link"].router-link-active,
+header[data-slot="header"] [data-slot="link"][data-active="true"],
+header[data-slot="header"] [data-slot="link"][aria-current="page"] {
+  color: #ffffff !important;
+}
+
+header[data-slot="header"] [data-slot="link"]::after {
+  background-color: rgba(255, 255, 255, 0.7) !important;
+}
